@@ -21,7 +21,7 @@
 		description="Parallax effect hero component, moving on scroll or mouse"
 		tags={['Svelte', 'CSS']}
 		route="/portfolio/demos/parallax"
-		github="https://gist.github.com/bionboy/150a1f1c80a1df40737c5f0eec537b62"
+		github="https://gist.github.com/lukefloden/150a1f1c80a1df40737c5f0eec537b62"
 	>
 		<Parallax title="hi!" islandScale={0.3} />
 	</DemoCard>
@@ -40,8 +40,8 @@
 		title="Perlin Plane"
 		description="An interactive 3d rendering of a 2d plane of 'perlin' noise. Made with three.js"
 		tags={['Three.js']}
-		route="https://bionboy.github.io/PerlinPlane/"
-		github="https://github.com/bionboy/PerlinPlane"
+		route="https://lukefloden.github.io/PerlinPlane/"
+		github="https://github.com/lukefloden/PerlinPlane"
 	>
 		<div class="demo-card-image">
 			<enhanced:img
@@ -56,8 +56,8 @@
 		title="Granulp5"
 		description="A web granular sampler and visualizer using p5.js"
 		tags={['p5.js']}
-		route="https://bionboy.github.io/Granulp5/"
-		github="https://github.com/bionboy/Granulp5"
+		route="https://lukefloden.github.io/Granulp5/"
+		github="https://github.com/lukefloden/Granulp5"
 	>
 		<div class="demo-card-image">
 			<enhanced:img class="rounded" alt="a visualizer for a granular synthesizer" src={granulp5} />

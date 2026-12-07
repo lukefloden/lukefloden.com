@@ -5,7 +5,7 @@
   Adapted to run with svader 
 
   Created: 2025-03-10
-  Author: https://github.com/bionboy
+  Author: https://github.com/lukefloden
 */
 
 #ifdef GL_ES

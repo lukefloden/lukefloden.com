@@ -9,7 +9,7 @@
 		description="Personal finance app managing currency conversions and tracking transactions"
 		tags={['Next.js', 'supabase', 'recharts', 'react-query']}
 		route="/portfolio/projects/lilygem"
-		github="https://github.com/bionboy/lilygem"
+		github="https://github.com/lukefloden/lilygem"
 	>
 		<div class="demo-card-image">
 			<enhanced:img
